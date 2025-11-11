@@ -2,10 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
-
 body {
   font-family: 'Inter', sans-serif;
+  color: white;
 }
+
+/* Fundo animado do portfólio */
+.bg-animated {
+  background: linear-gradient(135deg, #0F0A19, #180F2A, #1C1531, #2B1854);
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Animação simples de crescimento */
+@keyframes grow {
+  from { transform: scale(0.9); opacity: 0.8; }
+  to { transform: scale(1); opacity: 1; }
+}
+
 .animate-grow {
   animation: grow 1.5s ease-out forwards;
 }
